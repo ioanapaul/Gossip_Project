@@ -1,0 +1,9 @@
+<div class="container">
+  <h1 class="mb-4"><%= @gossip.title %></h1>
+  <p><%= @gossip.content %></p>
+  <p>
+    Auteur :
+    <%= link_to @gossip.user.first_name, user_path(@gossip.user), class: "link-primary" %>
+  </p>
+  <p>Date : <%= @gossip.created_at.strftime("%d/%m/%Y") %></p>
+</div>
